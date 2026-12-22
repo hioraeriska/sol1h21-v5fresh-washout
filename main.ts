@@ -136,7 +136,7 @@ function causalOrders(batch: any): Order[] {
       entry.set(pos.symbol, { seq, price: history[history.length - 1] ?? 1, kind: "held" });
     }
   }
-  for (const symbol of [...entry.keys()]) {
+  for (const [symbol] of [...entry]) {
     if (!held.has(symbol)) entry.delete(symbol);
   }
   const sells: { symbol: string; qty: bigint }[] = [];
