@@ -14,6 +14,8 @@ at 24.99% of equity with at most four open positions, 10% take-profit,
 a forced 8% sleeve from bar 58 when needed to reach the minimum trade
 count. No network, no secrets, no dependencies.
 
+[Bounty page](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-1071b92d)
+
 ![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d.svg)
 ![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d/hioraeriska/sol1h21-v5fresh-washout/rank.svg)
 ![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d/hioraeriska/sol1h21-v5fresh-washout/reward.svg)
